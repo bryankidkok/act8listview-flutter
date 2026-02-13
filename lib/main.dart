@@ -29,13 +29,13 @@ class Aviones extends StatelessWidget {
         centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 0, 0, 0),
         leading: const Icon(
-          Icons.sports_esports,
+          Icons.airplanemode_active,
           color: Color.fromARGB(255, 0, 225, 255),
         ),
         actions: const [
-          Icon(Icons.sports_esports, color: Colors.white),
+          Icon(Icons.airplanemode_active, color: Colors.white),
           SizedBox(width: 10),
-          Icon(Icons.games, color: Colors.white),
+          Icon(Icons.flight, color: Colors.white),
           SizedBox(width: 10),
         ],
       ),
@@ -62,7 +62,7 @@ class Aviones extends StatelessWidget {
         // El "leading" es el perfil con forma de dona
         leading: CircleAvatar(
           backgroundColor: colorPerfil,
-          child: const Icon(Icons.person, color: Colors.white),
+          child: const Icon(Icons.airplanemode_active, color: Colors.white),
         ),
         title: Text(
           nombre,
